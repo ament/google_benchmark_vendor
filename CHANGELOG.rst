@@ -2,6 +2,12 @@
 Changelog for package google_benchmark_vendor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.8.1 (2026-12-04)
+------------------
+* Update Google Benchmark to 1.9.1 and drop obsolete patch (`#38 <https://github.com/ament/google_benchmark_vendor/issues/38>`_)
+* Use the SPDX identifier Apache-2.0 in package.xml license tags (`#37 <https://github.com/ament/google_benchmark_vendor/issues/37>`_)
+* Contributors: Michael Carroll
+
 0.8.0 (2026-05-05)
 ------------------
 
